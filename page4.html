@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0 ">
+        <title>OBMC LP</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+
+        .navbar-underline {
+
+            height: 15px;
+            width: 100%;
+            background-color: #0d6efd;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.415);
+            top: 165px;
+
+        }
+
+        .large-break {
+
+            display: block;
+            margin-top: 100px;
+
+        }
+
+        body {
+
+            padding-top: 150px;
+            background-image: url(bgimg.png);
+            background-position: center;
+            background-repeat: repeat-y;
+            min-height: calc(100vh);
+            font-family: "Segoe UI", Arial, sans-serif;
+
+        }
+
+        table th {
+
+            font-weight: normal;
+
+        }
+
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow py-1 fixed-top">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#">
+                <img src="oblogo.png" alt="OBMC Logo" class="rounded img-fluid" id="logo" width="150px" height="150px">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+
+        <div class="collapse navbar-collapse" id="mynavbar">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="page2.html">Courses Offered</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="page3.html">Enroll</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="page4.html">Contact Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="page5.html">About the Group Members</a>
+                </li>
+            </ul>
+
+            <form class="d-flex">
+                <input class="form-control me-2" type="text" placeholder="Search">
+                <button class="btn btn-primary" type="button">Search</button>
+            </form>
+        </div>
+        </div>
+    </nav>
+
+    <div class="navbar-underline fixed-top"></div>
+
+        <div class="container">
+    <h1 class="text-center large-break fw-bold" style="font-size: 75px;">School Office Hours</p>
+</div>
+
+<div class="row justify-content-center">
+        <div class="col-lg-10">
+            <table class="table table-bordered table-hover" style="width: 100%;">
+                <thead>
+                    <tr class="text-center align-middle table-secondary">
+                        <th scope="col" class="w-15"> Day</th>
+                        <th scope="col" class="w-35"> Office Hours</th>
+                        <th scope="col" class="w-50"> Department</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr class="text-center align-middle">
+                        <th scope="row">Monday</th>
+                        <td>8:00 AM - 4:00 PM</td>
+                        <td>Registrar's Office</td>
+                    </tr>
+
+                    <tr class="text-center align-middle">
+                        <th scope="row">Tuesday</th>
+                        <td>8:00 AM - 4:00 PM</td>
+                        <td>Accounting Office</td>
+                    </tr>
+
+                    <tr class="text-center align-middle">
+                        <th scope="row">Wednesday</th>
+                        <td>8:00 AM - 4:00 PM</td>
+                        <td>Guidance Office</td>
+                    </tr>
+
+                    <tr class="text-center align-middle">
+                        <th scope="row">Thursday</th>
+                        <td>8:00 AM - 4:00 PM</td>
+                        <td>Principal's Office</td>
+                    </tr>
+
+                    <tr class="text-center align-middle">
+                        <th scope="row">Friday</th>
+                        <td>8:00 AM - 3:00 PM</td>
+                        <td>Admin's Office</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+<div class="container">
+    <h1 class="text-center large-break fw-bold" style="font-size: 75px;">Contact Us</p>
+</div>
+
+<div class="container"
+<form>
+    <br>
+      <div class="row">
+        <div class="col">
+            <label for="name" class="form-label">Full Name</label>
+            <br>
+            <input type="" name="" class="form-control" placeholder="ex. Juan Dela Cruz" required>
+        </div>
+
+      <div class="row">
+        <div class="col">
+          <label for="email" class="form-label">Email Address</label>
+          <br>
+          <input type="email" name="" class="form-control rounded" placeholder="example.address@gmail.com" required>
+        </div>
+
+        <div class="col">
+          <label for="number" class="form-label">Contact Number</label>
+          <br>
+          <input type="tel" name="" class="form-control rounded" placeholder="0912-345-6789" required>
+        </div>
+      </div>
+      </div>
+      <br>
+      <input type="submit" class="btn btn-primary form-control" value="Submit">
+      <br>
+      <br>
+    </form>
+</div>
+<br><br>
+
+    <footer class="bg-light text-center text-muted py-3">
+        <div class="container">
+            <small>&copy; 2026 OBMC. All rights reserved.</small>
+        </div>
+</footer>
+</body>
